@@ -25,3 +25,12 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+# Uydu / raster verileri
+*.tif
+*.tiff
+
+# Ham Sentinel klasörü
+Browser_images/
+
+# Ýstenmeyen indirilen harita çýktýsý
+map_with_scale.png

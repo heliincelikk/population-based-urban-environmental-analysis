@@ -1,0 +1,51 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mahmutlar Pilot Alanı",
+        "boundary_type": "approximate_pilot"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.07,
+              36.505
+            ],
+            [
+              32.095,
+              36.51
+            ],
+            [
+              32.125,
+              36.505
+            ],
+            [
+              32.135,
+              36.485
+            ],
+            [
+              32.12,
+              36.47
+            ],
+            [
+              32.085,
+              36.468
+            ],
+            [
+              32.065,
+              36.485
+            ],
+            [
+              32.07,
+              36.505
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
